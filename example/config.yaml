@@ -1,0 +1,37 @@
+# Example YAML configuration for run_pipeline.py (use snake_case keys)
+# Edit values below. Comments show type and purpose.
+
+# Base working directory (string)
+working_dir: "C:/Users/hoare/OneDrive/Bureau/Python VScode/Estar Sara 16.09.25 (modify 17.09.25)/Estar-copy-main/example"
+
+# Input directories (can reference ${working_dir})
+hs_dir: "${working_dir}/inputs/HS"                      # habitat suitability rasters (folder or tif)
+obs_dir: "${working_dir}/inputs/Obs"                    # observation rasters (folder or tif)
+iucn_dir: "${working_dir}/inputs/Reference range"       # reference range rasters (folder or tif)
+sampling_effort_dir: "${working_dir}/inputs/Sampling effort"  # optional sampling effort rasters
+
+# Output directory (base)
+output_dir: "${working_dir}/outputs"                    # base output folder
+
+# Reproducibility
+random_seed: 154784.58                                  # float
+
+# Optional single-file paths (set to null if unused)
+obstaxa_file: null                                      # string | null
+subregion_file: null                                    # string | null
+
+# Algorithm / processing parameters
+ref_range_smooth: 50            # int (smoothing distance in same units as rasters)
+weight_env: 0.5                 # float [0.0-1.0] weight for environmental term
+weight_density: 0.5             # float [0.0-1.0] weight for density term
+output_type: "CR + Cut50"       # string (e.g., "CR", "CR + Cut50")
+plot: false                     # bool (generate plots)
+hs_treatment: "nanmax"          # string (how to combine multiple HS rasters)
+max_points: 5000                # int (maximum observation points to use)
+kde_mode: "network KDE"         # string (KDE mode)
+
+# Output filename patterns (list of strings)
+output_name_patterns:
+  - "XxX_count_example.tif"
+  - "Habitat_Suitability_XxX_example.tif"
+  - "XxX_IUCN_example.tif"
