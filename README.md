@@ -12,6 +12,8 @@ This integration method permits to use  reference ranges and occurences alongsid
 regarding True Skill Statistic (TSS) and Area Under the Curve (AUC) scores. See the following plot showing the improvement on TSS max (for the best threshold for binarisation of the continuous output) VS the simple clipping method
 and habitat suitability without treatment. Green dots on the different maps represents ground truth locations with known presences (known absences are not plotted here). We used IUCN breeding range extents as reference ranges in this work.
 
+Direct link to the notebook for quick example >>> [Notebook](example/notebook_example.ipynb)
+
 ![alt text](<docs/final comparison (1).png>)
 
 Our work shows that when predicting the breeding ranges of European bird species, Estar method  outperformed the simpler clipping approach for approximately 75% of species. With the
@@ -40,7 +42,9 @@ Inputs → Core → Outputs
 Framework diagram (placeholder)  
 ![Framework](docs/fig_framework.png)  
 Example inputs → outputs (placeholders)  
-![Example inputs](example/inputs/placeholder_inputs.png) ![Example outputs](docs/castor_fiber_output_example.png)
+![Example input HS](<docs/input HS.png>)
+![Example Input Reference range](<docs/input RefRange.png>)
+![Example outputs](docs/castor_fiber_output_example.png)
 
 - Example data live under `example/inputs/`; produced results are in `example/outputs/`.
 
